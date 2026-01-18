@@ -1,0 +1,7 @@
+{
+  "name": "BotanyInsight: Plant Disease Detector",
+  "description": "An advanced AI-powered diagnostic tool for botanists and gardeners to identify plant diseases from leaf images using Gemini vision models.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
